@@ -18,3 +18,10 @@
 //files to be committed -> Files that have been staged and are ready to be included in the next commit. These files will be part of the commit history once the commit is made.
 
 //git status -> shows the current status
+
+//git commit -m "message" -> commits the files with a message
+
+//git log -> shows the commit history
+
+//upload project online using these commands
+//must have a github account and a repository created on github
